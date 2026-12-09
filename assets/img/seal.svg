@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Bureau seal">
+ <circle cx="60" cy="60" r="56" fill="#f3ecdc" stroke="#18282c" stroke-width="3"/>
+ <circle cx="60" cy="60" r="47" fill="none" stroke="#d65c37" stroke-width="2"/>
+ <path d="M60 20 68 42 91 42 72 56 79 79 60 65 41 79 48 56 29 42 52 42Z" fill="#d65c37"/>
+ <circle cx="60" cy="60" r="13" fill="#18282c"/>
+ <text x="60" y="103" font-size="7" text-anchor="middle" font-family="Arial" font-weight="700" fill="#18282c">B.U.E. • EST. UNNECESSARILY</text>
+</svg>
